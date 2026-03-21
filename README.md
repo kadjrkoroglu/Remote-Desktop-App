@@ -1,23 +1,23 @@
 # Remote Desktop App
 
-Bu proje, bir mobil uygulama (Flutter) üzerinden bir bilgisayarı uzaktan kontrol etmenizi sağlayan bir sistemdir.
+This project is a system that allows you to control a computer remotely through a mobile application (Flutter).
 
-## Proje Yapısı
+## Project Structure
 
-- **mobile_app/**: Flutter ile geliştirilen mobil uygulama. Bilgisayarın ekranını görüntüler ve fare/klavye komutlarını gönderir.
-- **pc_backend/**: Bilgisayarda çalışan Node.js sunucusu ve istemcisi. Ekran görüntüsü alır ve komutları işler.
+- **mobile_app/**: Mobile application developed with Flutter. It displays the computer's screen and sends mouse/keyboard commands.
+- **pc_backend/**: Node.js server and client running on the computer. It captures screenshots and processes commands.
 
-## Kurulum
+## Installation
 
 ### Mobile App
-1. `mobile_app` klasörüne gidin.
-2. `flutter pub get` komutunu çalıştırın.
-3. Uygulamayı başlatın.
+1. Navigate to the `mobile_app` directory.
+2. Run the `flutter pub get` command.
+3. Start the application.
 
 ### PC Backend
-1. `pc_backend` klasörüne gidin.
-2. `npm install` komutunu çalıştırın.
-3. `node server.js` ve `node pc-client.js` komutlarını çalıştırın.
+1. Navigate to the `pc_backend` directory.
+2. Run the `npm install` command.
+3. Run the `node server.js` and `node pc-client.js` commands.
 
-## Önemli Not
-Mobil uygulamadaki `serverUrl` değişkeninin bilgisayarınızın IP adresi (veya emülatör için `10.0.2.2`) ile doğru ayarlandığından emin olun.
+## Important Note
+Ensure that the `serverUrl` variable in the mobile application is correctly set to your computer's IP address (or `10.0.2.2` for an emulator).
